@@ -1,0 +1,12 @@
+<article class="paper{{ if not (.Resources.GetMatch "figure.png") }} nofig{{ end }}">
+  {{- with .Resources.GetMatch "figure.png" }}
+  {{- $t := .Resize "640x webp q88" }}
+  <a class="thumb" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt=""></a>
+  {{- end }}
+  <div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="authors">{{ with .Params.shortauthors }}{{ . | safeHTML }}{{ else }}{{ partial "authors.html" . }}{{ end }}</p>
+    <p class="venue">{{ .Params.venue }}{{ with .Params.note }} <span class="note">{{ . }}</span>{{ end }}</p>
+    <p class="links">{{ partial "paperlinks.html" . }}</p>
+  </div>
+</article>

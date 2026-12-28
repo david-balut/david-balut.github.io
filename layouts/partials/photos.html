@@ -1,0 +1,6 @@
+<div class="photos">
+{{- range . }}
+{{- $i := (resources.Get .file).Fill (printf "800x600 webp q82 %s" .anchor) }}
+  <img src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" loading="lazy" alt="{{ .alt }}">
+{{- end }}
+</div>

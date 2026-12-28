@@ -1,0 +1,6 @@
+<ul class="news">
+{{- range . }}
+  <li><time datetime="{{ .Date.Format "2006-01" }}">{{ .Date.Format "Jan 2006" }}</time>
+  <div><p class="t">{{ .Title }}</p>{{ .Content }}</div></li>
+{{- end }}
+</ul>

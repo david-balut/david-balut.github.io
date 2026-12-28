@@ -1,18 +1,11 @@
 ---
 title: "Fundamental Tests of Quantum Geometric Bounds in Ionic and Covalent Insulators using Inelastic X-Ray Scattering"
-date: 2026-01-01
+date: 2026-01-27
 author: ["David Bałut", "Barry Bradlyn", "Marcus D. Collins", "Peter Abbamonte"]
-description: "arXiv:2601.19054 (2026)"
 summary: "We use inelastic x-ray scattering to directly measure quantum geometry in diamond and LiF, finding that covalent bonds exhibit higher charge and information delocalization than ionic bonds."
-editPost:
-    URL: "https://arxiv.org/abs/2601.19054"
-    Text: "arXiv"
----
-
-##### Links
-
-+ [arXiv:2601.19054](https://arxiv.org/abs/2601.19054)
-
+venue: "arXiv:2601.19054 (2026)"
+arxiv: "2601.19054"
+figcaption: "Dimensionless quantum weight <em>aK</em>(<em>q</em>) of diamond (left) and LiF (right) against momentum transfer <em>q</em>. Markers are values from inelastic X-ray scattering. Shaded regions show the values that the <em>q</em>-dependent bounds permit. Dotted lines show the bounds at <em>q</em> → 0. The solid line is a non-interacting tight-binding model of diamond."
 ---
 
 ##### Abstract

@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="reading">
+  <p class="back"><a href="{{ "papers/" | relURL }}">Papers</a></p>
+  <h1>{{ .Title }}</h1>
+  <p class="authors">{{ partial "authors.html" . }}</p>
+  <p class="venue">{{ .Params.venue }}{{ with .Params.note }} <span class="note">{{ . }}</span>{{ end }}</p>
+  <p class="links">{{ partial "paperlinks.html" . }}</p>
+  {{- with .Resources.GetMatch "figure.png" }}
+  <figure><a href="{{ .RelPermalink }}"><img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Figure from the paper, described in the caption"></a>
+  <figcaption>{{ $.Params.figcaption | safeHTML }}</figcaption></figure>
+  {{- end }}
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ end }}

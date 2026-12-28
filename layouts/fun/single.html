@@ -1,15 +1,9 @@
-{{- define "main" }}
-<div class="post-single">
-    <header class="post-header">
-        <h1 class="post-title">{{ .Title }}</h1>
-    </header>
-    <div class="fun-gallery">
-        {{- $images := .Resources.ByType "image" }}
-        {{- range $images }}
-        <div class="fun-photo">
-            <img src="{{ .RelPermalink }}" alt="" loading="lazy" />
-        </div>
-        {{- end }}
-    </div>
-</div>
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="gallery">
+{{- range .Resources.ByType "image" }}
+{{- $t := .Resize "900x webp q82" }}
+<a href="{{ .RelPermalink }}"><img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" loading="lazy" alt="{{ .Title }}"></a>
 {{- end }}
+</div>
+{{ end }}

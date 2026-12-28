@@ -1,0 +1,5 @@
+{{- $n := len .Params.author -}}
+{{- range $i, $a := .Params.author -}}
+{{- if $i }}{{ if eq (add $i 1) $n }}{{ if gt $n 2 }},{{ end }} and {{ else }}, {{ end }}{{ end -}}
+{{- if eq $a site.Params.author }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end -}}
+{{- end -}}

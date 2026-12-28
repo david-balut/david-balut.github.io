@@ -1,14 +1,9 @@
 baseURL: "https://david-balut.github.io/"
 title: David Bałut
 theme: PaperMod
-
-enableInlineShortcodes: true
+languageCode: en
 enableRobotsTXT: true
-pagination:
-  pagerSize: 20
-
-taxonomies:
-    tag: tags
+disableKinds: ["taxonomy", "term"]
 
 menu:
     main:
@@ -17,81 +12,28 @@ menu:
           weight: 1
         - name: News
           url: news/
-          weight: 2
-        - name: Talks
-          url: talks/
           weight: 3
-        - name: Fun
-          url: fun/
-          weight: 4
-
-params:
-    description: "Personal website of David Bałut, physics student at the University of Illinois Urbana-Champaign interested in many-body physics."
-    author: David Bałut
-    # googleAnalyticsID: "G-XXXXX"
-    DateFormat: "January 2006"
-    defaultTheme: light
-    hideFooter: false
-    disableThemeToggle: true
-    ShowShareButtons: false
-    ShowReadingTime: false
-    disableSpecial1stPost: true
-    disableAnchoredHeadings: true
-    ShowPostNavLinks: false
-    ShowBreadCrumbs: false
-    ShowCodeCopyButtons: true
-    ShowAllPagesInArchive: false
-    MainSections: ["papers","news"]
-    ShowToc: false
-    disableScrollToTop: true
-    TocOpen: true
-    ShowWordCount: false
-    UseHugoToc: true
-    comments: false
-    math: true
-    profileMode:
-          enabled: true
-          title: David Bałut
-          subtitle: "I am a physics undergrad at the University of Illinois Urbana-Champaign, working with the groups of Peter Abbamonte and Barry Bradlyn. I am generally interested in condensed matter theory and many-body theory. I will be starting an MPhil in Physics at Cambridge in the fall, working with Professor Claudio Castelnovo. Following Cambridge, I will be joining UC Berkeley as a Chancellor's Fellow to pursue a PhD in condensed matter theory."
-          imageUrl: "profile.png"
-          imageWidth: 160
-          imageHeight: 160
-          buttons:
-            - name: Papers
-              url: papers/
-            - name: News
-              url: news/
-            - name: Talks
-              url: talks/
-            - name: Fun
-              url: fun/
-
-    socialIcons:
-        - name: Email
-          url: mailto:davidbalut@gmail.com
-        - name: Google Scholar
-          url: https://scholar.google.com/citations?hl=en&user=3pZLDeAAAAAJ
+        # - name: Fun
+        #   url: fun/
+        #   weight: 4
         - name: CV
           url: cv.pdf
+          weight: 5
 
-    assets:
-        disableScrollBarStyle: true
-    cover:
-        hiddenInList: false
-        hiddenInSingle: true
-    label:
-      text: "David Bałut"
-      icon: favicon.ico
-      iconHeight: 18
+params:
+    description: "David Bałut is an MPhil student in condensed matter theory at the University of Cambridge."
+    author: David Bałut
+    role: "MPhil student in Physics"
+    group: "Theory of Condensed Matter Group"
+    groupURL: "https://www.tcm.phy.cam.ac.uk/"
+    institution: "Cavendish Laboratory, University of Cambridge"
+    email: davidbalut@gmail.com
+    scholar: "https://scholar.google.com/citations?hl=en&user=3pZLDeAAAAAJ"
 
 markup:
     goldmark:
         renderer:
             unsafe: true
     highlight:
-        guessSyntax: true
-        style: autumn 
-    tableOfContents:
-        endLevel: 2
-        ordered: false
-        startLevel: 2
+        noClasses: true
+        style: bw

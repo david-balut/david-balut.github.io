@@ -1,0 +1,5 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ partial "newslist.html" .RegularPages.ByDate.Reverse }}
+{{ partial "photos.html" site.Data.photos.news }}
+{{ end }}

@@ -1,0 +1,35 @@
+{{ define "main" }}
+<div class="home">
+<aside class="profile">
+  <img src="{{ "profile.png" | relURL }}" width="357" height="238" alt="Portrait of {{ site.Title }}">
+  <h1>{{ site.Title }}</h1>
+  <p class="role">{{ site.Params.role }}</p>
+  <p><a href="{{ site.Params.groupURL }}">{{ site.Params.group }}</a><br>{{ site.Params.institution }}</p>
+  <ul>
+    <li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
+    <li><a href="{{ site.Params.scholar }}">Google Scholar</a></li>
+    <li><a href="{{ "cv.pdf" | relURL }}">Curriculum vitae (PDF)</a></li>
+  </ul>
+</aside>
+<div class="body">
+  <section class="intro">{{ .Content }}</section>
+  <section>
+    <div class="head"><h2>Recent papers</h2><a href="{{ "papers/" | relURL }}">All papers</a></div>
+    {{- range first 3 (where site.RegularPages "Section" "papers").ByDate.Reverse }}{{ partial "paper.html" . }}{{ end }}
+  </section>
+  <section>
+    <div class="head"><h2>News</h2><a href="{{ "news/" | relURL }}">All news</a></div>
+    {{ partial "newslist.html" (first 5 (where site.RegularPages "Section" "news").ByDate.Reverse) }}
+  </section>
+  <section>
+    <h2>Education</h2>
+    <ul class="rows">{{ range site.Data.education }}<li><div><strong>{{ .name }}</strong><br>{{ .detail }}</div><span>{{ .date }}</span></li>{{ end }}</ul>
+  </section>
+  <section>
+    <h2>Awards</h2>
+    <ul class="rows">{{ range site.Data.awards }}<li><div><strong>{{ .name }}</strong><br>{{ .detail }}</div><span>{{ .year }}</span></li>{{ end }}</ul>
+  </section>
+</div>
+</div>
+{{ partial "photos.html" site.Data.photos.home }}
+{{ end }}

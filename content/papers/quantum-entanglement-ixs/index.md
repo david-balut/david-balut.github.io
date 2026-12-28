@@ -1,19 +1,13 @@
 ---
 title: "Quantum entanglement and quantum geometry measured with inelastic X-ray scattering"
-date: 2025-03-01
+date: 2025-03-18
 author: ["David Bałut", "Barry Bradlyn", "Peter Abbamonte"]
-description: "Physical Review B 111, 125161 (2025)"
 summary: "We use inelastic X-ray scattering to experimentally investigate quantum geometry and quantum information in LiF, computing the quantum Fisher information."
-editPost:
-    URL: "https://doi.org/10.1103/PhysRevB.111.125161"
-    Text: "Physical Review B"
----
-
-##### Links
-
-+ [arXiv:2409.15583](https://arxiv.org/abs/2409.15583)
-+ [Physical Review B](https://doi.org/10.1103/PhysRevB.111.125161)
-
+venue: "Physical Review B 111, 125161 (2025)"
+arxiv: "2409.15583"
+doi: "10.1103/PhysRevB.111.125161"
+note: "Editors' Suggestion"
+figcaption: "Inelastic X-ray scattering spectra of LiF, measured at the Advanced Photon Source. The intensity (photons per second) is shown against the energy loss of the photon. Each color is a different momentum transfer <em>q</em> along the (100) direction."
 ---
 
 ##### Abstract

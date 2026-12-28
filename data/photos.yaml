@@ -1,0 +1,12 @@
+home:
+  - {file: "photos/cambridge-punting.jpg", anchor: "Center", alt: "Punts on the river below a stone bridge in Cambridge"}
+  - {file: "photos/cambridge-house-bikes.jpg", anchor: "Center", alt: "Two bicycles on a path in front of a white house"}
+  - {file: "photos/cambridge-willow.jpg", anchor: "Center", alt: "A willow and an autumn tree beside the river"}
+papers:
+  - {file: "photos/lake.jpg", anchor: "Center", alt: "A still alpine lake below granite peaks"}
+  - {file: "photos/summits.jpg", anchor: "Center", alt: "Jagged mountain summits under high clouds"}
+  - {file: "photos/trail.jpg", anchor: "Center", alt: "A gravel trail across a green ridge"}
+news:
+  - {file: "photos/football-stadium.jpg", anchor: "Center", alt: "A football match under floodlights"}
+  - {file: "photos/london-street-1.jpg", anchor: "Top", alt: "Bare trees and white terraced houses in London"}
+  - {file: "photos/london-dog.jpg", anchor: "Center", alt: "A small dog in a red coat at dusk"}
