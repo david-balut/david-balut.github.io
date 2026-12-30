@@ -6,7 +6,7 @@
   <p class="role">{{ site.Params.role }}</p>
   <p><a href="{{ site.Params.groupURL }}">{{ site.Params.group }}</a><br>{{ site.Params.institution }}</p>
   <ul>
-    <li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
+    <li><a href="mailto:{{ replace site.Params.email " " "" }}">{{ site.Params.email }}</a></li>
     <li><a href="{{ site.Params.scholar }}">Google Scholar</a></li>
     <li><a href="{{ "cv.pdf" | relURL }}">Curriculum vitae (PDF)</a></li>
   </ul>
