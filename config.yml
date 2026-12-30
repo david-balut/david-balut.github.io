@@ -21,6 +21,7 @@ menu:
           weight: 5
 
 params:
+    headerTitle: "David Bałut's research page"
     description: "David Bałut is an MPhil student in condensed matter theory at the University of Cambridge."
     author: David Bałut
     role: "MPhil student in Physics"
