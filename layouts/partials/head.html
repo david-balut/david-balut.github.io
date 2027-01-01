@@ -3,6 +3,7 @@
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
 {{- $d := or .Params.summary .Description site.Params.description }}
 <meta name="description" content="{{ $d }}">
+{{ if .IsHome }}<meta name="google-site-verification" content="C9U2DBSjmsssl-_FvDUPFnnBwBkQ9ugvivzYfzZbWT0">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:description" content="{{ $d }}">
